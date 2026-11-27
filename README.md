@@ -101,9 +101,9 @@ _Seção atualizada à medida que a execução avança. O destaque do bug mais r
 
 ## ▶️ Como executar os testes
 
-**Testes manuais (Web):** suba a aplicação (veja abaixo), acesse `http://localhost:3030` e siga os cenários da pasta `testes/web`.
+**Testes manuais (Web):** suba a aplicação (veja abaixo), acesse `http://localhost:3030` e siga os cenários da pasta `testes-manuais\web`.
 
-**Testes de API:** use o Swagger UI em `http://localhost:3030/api-docs` e siga os cenários da pasta `testes/api`.
+**Testes de API:** use o Swagger UI em `http://localhost:3030/api-docs` e siga os cenários da pasta `testes-manuais\api`.
 
 > 💡 Dica de ambiente: o banco é em memória e **volta ao estado inicial a cada reinício**, então reinicie a aplicação para repetir os testes com os mesmos dados.
 

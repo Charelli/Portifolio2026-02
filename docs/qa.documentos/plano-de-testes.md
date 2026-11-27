@@ -139,7 +139,7 @@ Definir a estratégia, o escopo, os recursos e os critérios para validar as qua
 |---|---|
 | Plano de testes | `docs/plano-de-testes.md` |
 | Modelagem de testes (partição, AVL, tabela de decisão) | `docs/` |
-| Cenários Gherkin (Web e API) | `features/web` e `features/api` |
+| Cenários Gherkin (Web e API) | `testes-manuais\api` e `testes-manuais\web` |
 | Sessão exploratória | `docs/sessao-exploratoria-vader.md` |
 | Bugs | GitHub Issues |
 | Relatório final de execução | _a definir_ |
